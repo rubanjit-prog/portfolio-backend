@@ -12,14 +12,11 @@ const app = express();
 /* =========================
    MIDDLEWARE
 ========================= */
-app.use(express.json());
 
-app.use(
-    cors({
-        origin: "https://rubanportfolio.vercel.app", // ✅ your Vercel frontend
-        methods: ["POST", "GET"],
-    })
-);
+
+app.use(express.json());
+app.use(cors());
+
 
 /* =========================
    MONGODB
